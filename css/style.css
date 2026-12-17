@@ -1,0 +1,14 @@
+/* Rangeen palette (exact hexes from the brand board)
+   Oxblood #5E1F28 | Thread gold #D99A1E | Marigold #E8622A | Rani #C8205C
+   Saffron #EEA92A | Sage #8C9A5B | Cotton #F5F0E4 */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F5F0E4}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #EEA92A;outline-offset:2px}
+button{transition:transform .15s ease}
+button:hover{transform:translateY(-2px)}
+button:disabled{opacity:.6;cursor:wait}
+img{max-width:100%}
+[id]{scroll-margin-top:12px}
